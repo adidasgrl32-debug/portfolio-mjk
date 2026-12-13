@@ -159,3 +159,12 @@
     overflow: hidden;
   }
 }
+
+@media (max-width: 400px) {
+  .project__description--title {
+    font-size: 12px;
+  }
+  .project__description--sub-title {
+    font-size: 12px;
+  }
+}

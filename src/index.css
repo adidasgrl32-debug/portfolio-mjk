@@ -613,5 +613,7 @@ body.modal--open {
   .landing__content--title {
     font-size: 44px;
   }
+  .dark-theme .btn__menu {
+    color: #ffff;
+  }
 }
-
