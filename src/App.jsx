@@ -1,7 +1,10 @@
 import { useState, useEffect } from 'react';
 import './index.css';
-import HeroVisual from './components/HeroVisual';
+import HeroVisual from './components/HeroVisual.jsx';
 import logo from './assets/logo.svg';
+import TechIcons from './components/TechIcons.jsx';
+import Projects from './components/Projects.jsx';
+import emailjs from '@emailjs/browser';
 
 function App() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -37,8 +40,13 @@ function App() {
 
   function toggleModal() {
     setIsModalOpen((prev) => {
-      if (prev) setFormStatus('idle'); 
-      return !prev;
+     const nextState = !prev;
+      if (nextState) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        setFormStatus('idle');
+      }
+      return nextState;
     });
   }
 
@@ -51,23 +59,24 @@ function App() {
     event.preventDefault();
     setFormStatus('loading');
 
-    window.emailjs
+     window.emailjs
       .sendForm(
-        'service_80ih0if',
-        'template_d9refyl',
-        event.target,
-        'user_K1PoFs8pB2YVWStDxrUls'
-      )
-      .then(() => {
-        setFormStatus('success');
-        event.target.reset();
-      })
-      .catch(() => {
-        setFormStatus('idle');
-        alert(
-          'The email service is temporarily unavailable. Please contact me directly at adidasgrl32@gmail.com'
-        );
-      });
+      'service_0byqd0o',
+      'template_ugly7fj',
+      event.target,
+      { publicKey: 'OM0ys2uHps6RHXBKf' }
+    )
+    .then(() => {
+      setFormStatus('success');
+      event.target.reset();
+    })
+    .catch((error) => {
+      console.error('EmailJS error:', error);
+      setFormStatus('idle');
+      alert(
+       'The email service is temporarily unavailable. Please contact me directly at adidasgrl32@gmail.com'
+    );
+   });
   }
 
   return (
@@ -173,7 +182,7 @@ function App() {
               <ul className="landing__content--links">
                 <li>
                   <a
-                    href="https://www.linkedin.com/in/melissa-killen/"
+                    href="https://www.linkedin.com/in/melissa-killen-65887413a/"
                     rel="noreferrer"
                     target="_blank"
                     className="landing__content--link"
@@ -196,20 +205,49 @@ function App() {
                 <li>
                   <a
                     href="/assets/resume.pdf"
-                    rel="noreferrer"
                     target="_blank"
+                    rel="noopener noreferrer"
                     className="landing__content--link"
                     id="link3"
+                    aria-label="View and download resume PDF"
                   >
                     <i className="fa-regular fa-file-pdf landing__content--link-img" aria-hidden="true"></i>
                   </a>
                 </li>
               </ul>
             </div>
-
             <HeroVisual />
-
-            <button
+              </div>
+            </div>
+          </div>
+          <Projects />
+          <footer>
+            <div className="footer__content">
+              <div className="footer__logo--container">
+                <a href="#" className="footer__anchor">
+                <img id="personal-logo" src={logo} alt="Personal logo" />
+                  <span className="footer__logo__popper"> 
+                     Top ↑
+                    <i className="fas fa-arrow-up" aria-hidden="true"></i>
+                  </span>
+                </a>
+              </div>
+              <ul className="footer__social-links">
+                <li className="footer__social-link">
+                  <a href="https://www.linkedin.com/in/melissa-killen-65887413a/" target="_blank">LinkedIn</a>
+                </li>
+                  <li className="footer__social-link">
+                  <a href="https://github.com/adidasgrl32-debug" target="_blank">GitHub</a>
+                </li>
+                 <li className="footer__social-link">
+                  <a href="assets/resume.pdf" target="_blank">Resume</a>
+                </li>
+              </ul>
+              <p className="copyright">Copyright &copy; 2026 Melissa J. Killen</p>
+            </div>
+          </footer>
+          
+             <button
               type="button"
               className="mail__btn"
               onClick={toggleModal}
@@ -217,20 +255,19 @@ function App() {
             >
               <i className="fa-solid fa-envelope mail__btn--link" aria-hidden="true"></i>
             </button>
-
-            <div className="modal modal__original">
+          <div className="modal modal__original">
               {/* Left Half: About */}
-              <div className="modal__half modal__about">
-                <h2 className="modal__title">Here's more about my work.</h2>
-                <h3 className="modal__subtitle">Frontend Software Engineer</h3>
+            <div className="modal__half modal__about">
+              <h2 className="modal__title">Here's more about my work.</h2>
+              <h3 className="modal__subtitle">Frontend Software Engineer</h3>
                 <p className="modal__description">
-                  I'm a <b className="text--blue">frontend software engineer</b> who loves crafting web
-                  experiences that feel effortless to use.
-                  <br />
-                  Before focusing full-time on frontend development, I spent most of my time managing an
-                  enrollment website—giving me a practical, user-first lens on problem-solving.
-                </p>
-              </div>
+                  I'm a <b className="text--blue">frontend software engineer</b> who loves crafting web experiences that feel effortless to use.
+               </p>
+               <p className="modal__description" style={{ marginTop: '14px' }}>
+                  Before focusing full-time on frontend development, I spent most of my time managing an enrollment website—giving me a practical, user-first lens on problem-solving.
+               </p>
+              <TechIcons />
+            </div>
 
               {/* Right Half: Contact Form */}
               <div className="modal__half modal__contact">
@@ -286,9 +323,6 @@ function App() {
                     aria-hidden="true"
                   ></i>
                 </div>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </div>

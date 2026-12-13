@@ -60,7 +60,7 @@ export default function HeroVisual() {
                 {'{\n'}
                 {'  '}<span className="prop">"frontend"</span>: [<span className="str">"React"</span>, <span className="str">"Next.js"</span>, <span className="str">"JS"</span>],{'\n'}
                 {'  '}<span className="prop">"styling"</span>: [<span className="str">"Tailwind CSS"</span>, <span className="str">"CSS3"</span>],{'\n'}
-                {'  '}<span className="prop">"tools"</span>: [<span className="str">"Vite"</span>, <span className="str">"Firebase"</span>, <span className="str">"Git"</span>]{'\n'}
+                {'  '}<span className="prop">"backend"</span>: [<span className="str">"Node.js"</span>, <span className="str">"PostgreSQL"</span>]{'\n'}
                 {'}'}
               </code>
             </pre>
