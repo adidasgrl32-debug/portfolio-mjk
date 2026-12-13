@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" fill="none">
+  <defs>
+    <linearGradient id="mjk-grad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#mjk-grad)" />
+  <text x="56" y="72" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-weight="800" font-size="40">MJK</text>
+  <circle cx="102" cy="70" r="5" fill="#93c5fd" />
+</svg>
