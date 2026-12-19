@@ -29,7 +29,7 @@ export default function HeroVisual() {
               className={activeTab === 'about' ? 'tab active' : 'tab'}
               onClick={() => setActiveTab('about')}
             >
-              melissa.js
+              melissa.ts
             </button>
             <button
               type="button"
@@ -58,9 +58,9 @@ export default function HeroVisual() {
             <pre className="code-block">
               <code>
                 {'{\n'}
-                {'  '}<span className="prop">"frontend"</span>: [<span className="str">"React"</span>, <span className="str">"Next.js"</span>, <span className="str">"JS"</span>],{'\n'}
+                {'  '}<span className="prop">"frontend"</span>: [<span className="str">"React"</span>, <span className="str">"Next.js"</span>, <span className="str">"TypeScript"</span>, <span className="str">"JavaScript"</span>],{'\n'}
                 {'  '}<span className="prop">"styling"</span>: [<span className="str">"Tailwind CSS"</span>, <span className="str">"CSS3"</span>],{'\n'}
-                {'  '}<span className="prop">"backend"</span>: [<span className="str">"Node.js"</span>, <span className="str">"PostgreSQL"</span>]{'\n'}
+                {'  '}<span className="prop">"backend"</span>: [<span className="str">"Node.js"</span>, <span className="str">"PostgreSQL"</span>, <span className="str">"Python"</span>]{'\n'}
                 {'}'}
               </code>
             </pre>

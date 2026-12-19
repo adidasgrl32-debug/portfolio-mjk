@@ -174,7 +174,7 @@ function App() {
               <p className="landing__content--description">
                 I'm Melissa, a{' '}
                 <b className="text--blue">frontend software engineer.</b>{' '}
-                I turn ideas into interactive, user-friendly web experiences on the frontend. Here’s more{' '}
+                I turn complex ideas into fast, interactive and user-friendly web experiences. Here’s more{' '}
                 <b className="text--blue click" onClick={toggleModal}>
                   about my work.
                 </b>
@@ -264,7 +264,7 @@ function App() {
                   I'm a <b className="text--blue">frontend software engineer</b> who loves crafting web experiences that feel effortless to use.
                </p>
                <p className="modal__description" style={{ marginTop: '14px' }}>
-                  Before focusing full-time on frontend development, I spent most of my time managing an enrollment website—giving me a practical, user-first lens on problem-solving.
+                  Before transitioning full-time into frontend engineering, I managed a live enrollment website—giving me hands-on experience with real user traffic, conversion flows, and building reliable interfaces under real-world constraints.
                </p>
               <TechIcons />
             </div>

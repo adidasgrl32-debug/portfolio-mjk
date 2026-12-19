@@ -443,23 +443,23 @@ nav {
 }
 
 .modal__languages {
-  display: flex;
-  flex-wrap: wrap;
+   display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px 12px;
+  justify-items: center;
   margin-top: 24px;
 }
 
 .modal__language {
-  width: 25%;
-  padding: 14px;
-  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  transition: transform 250ms ease, filter 250ms ease;
+  justify-content: center;
+  margin: 0;
+  transition: transform 300ms ease;
 }
 
 .modal__language:hover {
-  filter: brightness(85%);
   transform: scale(0.92);
 }
 
@@ -479,8 +479,15 @@ nav {
 }
 
 .modal__language--img {
-  width: 44px;
-  height: 44px;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 8px;
+}
+
+.language__name {
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
 }
 
 @keyframes spinner {
@@ -615,5 +622,18 @@ body.modal--open {
   }
   .dark-theme .btn__menu {
     color: #ffff;
+  }
+  .modal__languages {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px 8px;
+  }
+
+  .modal__language--img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .language__name {
+    font-size: 12px;
   }
 }
