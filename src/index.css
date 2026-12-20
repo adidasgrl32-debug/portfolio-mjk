@@ -329,10 +329,10 @@ nav {
   left: 50%;
   transform: translate(-50%, -50%);
   width: 90%;
-  max-width: 1050px;
-  min-height: 620px;
+  max-width: 960px;
+  max-height: 90vh;
   border-radius: 20px;
-  overflow: hidden;
+  overflow: hidden; 
   display: flex;
   visibility: hidden;
   z-index: -1;
@@ -347,12 +347,8 @@ nav {
 
 .modal__half {
   width: 50%;
-  padding: 56px;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  position: relative;
-  transition: transform 350ms ease-in-out;
+  padding: 1.75rem 2.25rem;
+  overflow-y: auto;      
 }
 
 .modal__about {
@@ -373,27 +369,27 @@ nav {
 }
 
 .modal__title {
-  font-size: 28px;
+  font-size: 26px;
   font-weight: 700;
   line-height: 1.2;
 }
 
 .modal__subtitle {
-  margin: 10px 0 22px 0;
+  margin: 6px 0 14px 0;
   font-size: 14px;
   font-weight: 400;
   opacity: 0.85;
-  line-height: 1.5;
+  line-height: 1.45;
 }
 
 .modal__description {
-  line-height: 1.75;
-  font-size: 16px;
+  line-height: 1.5;
+  font-size: 15px;
 }
 
 .modal__direct-contact {
-  margin-top: 24px;
-  padding-top: 20px;
+  margin-top: 14px; 
+  padding-top: 14px; 
   border-top: 1px solid rgba(255, 255, 255, 0.1);
   display: flex;
   flex-wrap: wrap;
@@ -435,13 +431,13 @@ nav {
 
 /* FORM STYLES */
 .form__item {
-  margin-bottom: 18px;
+  margin-bottom: 12px;
 }
 
 .form__item--label {
   display: block;
-  margin-bottom: 6px;
-  font-size: 14px;
+  margin-bottom: 4px;
+  font-size: 13px;
   font-weight: 600;
 }
 
@@ -451,8 +447,8 @@ nav {
   color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 8px;
-  padding: 12px 14px;
-  font-size: 15px;
+  padding: 10px 12px; 
+  font-size: 14px;
   outline: none;
   transition: border-color 200ms ease, box-shadow 200ms ease;
 }
@@ -468,7 +464,7 @@ nav {
 
 textarea.input {
   resize: vertical;
-  min-height: 110px;
+  min-height: 82px;
 }
 
 .form__submit {
@@ -478,9 +474,9 @@ textarea.input {
   color: white;
   font-weight: 700;
   width: 100%;
-  max-width: 240px;
-  padding: 12px 24px;
-  font-size: 16px;
+  max-width: 220px;
+  padding: 10px 20px;
+  font-size: 15px;
   cursor: pointer;
   transition: all 250ms ease;
 }
@@ -526,9 +522,9 @@ textarea.input {
 .modal__languages {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
-  gap: 12px;
-  margin-top: 16px;
-  margin-bottom: 20px;
+  gap: 10px;
+  margin-top: 12px;
+  margin-bottom: 14px;
 }
 
 .modal__language {
@@ -538,7 +534,7 @@ textarea.input {
   justify-content: center;
   width: 100%;
   margin: 0;
-  padding: 12px, 6px;
+  padding: 10px 6px;
   background-color: #ffffff;
   border: 1px solid #e2e8f0;
   border-radius: 10px;
@@ -564,19 +560,23 @@ textarea.input {
 }
 
 .modal__language--img {
-  width: 32px;
-  height: 32px;
+  width: 28px;
   display: block;
 }
 
 .language__name {
-  font-size: 13px;
-  font-weight: 500;
+  margin-top: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #475569;
   text-align: center;
+  white-space: nowrap;
 }
 
 .currently-focused {
-  margin-top: 28px;
+  margin-top: 14px;
+  font-size: 14px;
+  line-height: 1.5;
 }
 
 @keyframes spinner {
@@ -749,24 +749,21 @@ body.modal--open {
     text-align: center;
     padding-top: 10px;
   }
-
   .landing__content--links {
     justify-content: center;
   }
-
   .modal {
     flex-direction: column;
-    min-height: auto;
     max-height: 90vh;
-    overflow-y: auto;
+    overflow-y: auto; 
   }
-
   .modal__half {
     width: 100%;
     padding: 36px 24px;
+    overflow-y: visible; 
   }
   .modal__exit {
-    color: #0f172a;
+    color: #0f172a; 
     top: 20px;
     right: 20px;
   }
