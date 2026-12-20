@@ -21,7 +21,7 @@ const projects = [
   {
     id: 2,
     title: 'Skinstric — AI Skincare Analysis Experience',
-    subtitle: 'Next.js(App Router) • React • Tailwind CSS • Framer Motion • REST API',
+    subtitle: 'Next.js (App Router) • React • Tailwind CSS • Framer Motion • REST API',
     description:[
       'Server-Side API Proxy: Built a custom Next.js route handler (/api/phase-one) to relay user onboarding data to external Google Cloud Functions, eliminating CORS issues and ensuring reliable error handling.',
       'Choreographed Motion & Responsive Geometry: Engineered interactive hover states and multi-step transitions with Framer Motion (layoutId), adapting nested geometric layouts cleanly across desktop, tablet, and mobile viewports.',
@@ -34,7 +34,7 @@ const projects = [
   {
     id: 3,
     title: 'Ultraverse — NFT Marketplace',
-    subtitle: 'React • JavaScript(ES6+) • REST APIs • CSS3',
+    subtitle: 'React • JavaScript (ES6+) • REST APIs • CSS3',
     description:[
       'Real-Time Countdown Synchronization: Built self-updating countdown timers using React lifecycle hooks (useEffect / setInterval) with proper cleanup to prevent memory leaks across multiple active auction cards.',
       'Dynamic Routing & Query Filtering: Configured React Router with dynamic parameters (/item-details/:id, /author/:id) and connected filter dropdowns directly to backend query endpoints for instant sorting.',
@@ -113,6 +113,7 @@ export default function Projects() {
               aria-label={`${project.title} GitHub repository`}
             >
               <i className="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub</span>
             </a>
             <a
               href={project.liveUrl}
@@ -122,6 +123,7 @@ export default function Projects() {
               aria-label={`${project.title} live demo`}
             >
               <i className="fas fa-link" aria-hidden="true"></i>
+                <span>Live Demo</span>
             </a>
           </div>
         </div>

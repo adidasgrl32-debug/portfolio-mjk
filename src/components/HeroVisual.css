@@ -123,11 +123,12 @@
 
 .floating-badge {
   position: absolute;
-  bottom: -14px;
+  bottom: -44px;
   right: 16px;
   background: #ffffff;
   padding: 8px 14px;
   border-radius: 999px;
+  border: 1px solid #e2e8f0;
   box-shadow: 0 8px 20px rgba(30, 64, 175, 0.14);
   display: flex;
   align-items: center;
@@ -135,6 +136,7 @@
   font-size: 0.8rem;
   font-weight: 600;
   color: #1e293b;
+  z-index: 2;
 }
 
 .pulse-dot {
@@ -169,7 +171,28 @@
   color: #5eead4;
 }
 
-.dark-theme .card-footer,
 .dark-theme .floating-badge {
   background: #1e293b;
 }
+
+.dark-theme .tab {
+  color: #c084fc;
+}
+
+.dark-theme .kw,
+.dark-theme .keyword {
+  color: #c084fc;
+}
+
+.dark-theme .mail__btn {
+  background-color: var(--accent-blue); 
+  color: #ffffff;
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35);
+}
+
+.dark-theme .card-footer {
+  background: rgba(30, 41, 59, 0.8);
+  border-top: 1px solid rgba(148, 163, 184, 0.15);
+  color: #94a3b8;
+}
+
