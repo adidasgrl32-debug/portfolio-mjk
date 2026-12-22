@@ -588,8 +588,12 @@ textarea.input {
   position: absolute;
   top: 24px;
   right: 28px;
+  background: transparent;
+  border: none;
+  padding: 8px;
   color: #fff;
   font-size: 28px;
+  cursor: pointer;
   z-index: 10;
 }
 
@@ -756,6 +760,7 @@ body.modal--open {
     flex-direction: column;
     max-height: 90vh;
     overflow-y: auto; 
+    display: block;
   }
   .modal__half {
     width: 100%;
@@ -763,9 +768,21 @@ body.modal--open {
     overflow-y: visible; 
   }
   .modal__exit {
-    color: #0f172a; 
-    top: 20px;
-    right: 20px;
+    position: sticky;
+    top: 16px;
+    margin-left: auto;
+    margin-right: 16px;
+    margin-bottom: -44px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    color: #0f172a;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.15);
+    z-index: 50;
   }
 }
 

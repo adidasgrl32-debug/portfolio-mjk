@@ -287,6 +287,14 @@ function App() {
               <i className="fa-solid fa-envelope mail__btn--link" aria-hidden="true"></i>
             </button>
           <div className="modal modal__original">
+               <button
+                  type="button"
+                  className="modal__exit click"
+                  onClick={toggleModal}
+                  aria-label="Close modal"
+                  >
+                  <i className="fas fa-times" aria-hidden="true"></i>
+                </button>
               {/* Left Half: About */}
             <div className="modal__half modal__about">
               <h2 className="modal__title">A little more about me</h2>
@@ -315,11 +323,6 @@ function App() {
 
               {/* Right Half: Contact Form */}
               <div className="modal__half modal__contact">
-                <i
-                  className="fas fa-times modal__exit click"
-                  onClick={toggleModal}
-                  aria-hidden="true"
-                ></i>
                 <h2 className="modal__title">Let’s connect!</h2>
                 <h3 className="modal__subtitle">
                   I'm currently open to frontend engineering roles and new projects—drop a note below.
