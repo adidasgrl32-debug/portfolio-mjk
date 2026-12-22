@@ -5,6 +5,7 @@ import logo from './assets/logo.svg';
 import TechIcons from './components/TechIcons.jsx';
 import Projects from './components/Projects.jsx';
 import emailjs from '@emailjs/browser';
+import { Analytics } from "@vercel/analytics/react"
 
 function App() {
   const [isModalOpen, setIsModalOpen] = useState(false);
